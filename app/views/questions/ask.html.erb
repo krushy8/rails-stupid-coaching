@@ -1,0 +1,10 @@
+<div class="container">
+  <h1>Stupid Coaching</h1>
+  <form class="w-100" action="/answer" method="get" data-turbo="false">
+    <label for="question" class="form-label">Ask your coach anything..</label>
+    <div class="d-flex">
+      <input type="text" class="form-control" id="question" name="question" value="<%= @question %>">
+      <input type="submit" class="btn btn-primary rounded" value="Ask">
+    </div>
+  </form>
+</div>
